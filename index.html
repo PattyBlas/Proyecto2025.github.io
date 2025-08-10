@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dulce Tentación Pastelería</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo-container">
+        <img src="img/logo.png" alt="Logo" class="logo-img" />
+        <span class="logo-text">Dulce Tentación</span>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="nav main-nav">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="integrantes.html">Integrantes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+     <h2>Endulzamos tus mejores momentos</h2>
+     <p>Tortas, cupcakes y postres personalizados para cada ocasión</p>
+     <a href="#servicios" class="btn">Ver Servicios</a>
+     </div>
+    </section>
+
+    <section id="nosotros" class="info">
+      <h2>Sobre Nosotros</h2>
+      <div class="content-img-text">
+        <img src="img/equipo.jpg" alt="Nuestro equipo" />
+        <p>
+          En Dulce Tentación creamos experiencias dulces inolvidables. Somos una pastelería artesanal de Lima especializada en productos personalizados para bodas, cumpleaños, baby showers y más.
+        </p>
+      </div>
+    </section>
+
+    <section id="productos" class="productos">
+  <h2>Nuestros Productos</h2>
+  <div class="grid-productos">
+    <div class="producto-card">
+      <img src="img/producto1.png" alt="Tortas" />
+      <h3>Tortas</h3>
+      <p>Bizcocho húmedo con cobertura de ganache.</p>
+    </div>
+    <div class="producto-card">
+      <img src="img/producto2.jpg" alt="Cupcakes" />
+      <h3>Cupcakes</h3>
+      <p>Decorados con crema pastelera y chispas.</p>
+    </div>
+    <div class="producto-card">
+      <img src="img/producto3.jpg" alt="Bocaditos" />
+      <h3>Bocaditos Gourmet</h3>
+      <p>Delicadas miniaturas dulces, ideales para mesas de postres y eventos especiales.</p>
+    </div>
+    <div class="producto-card">
+      <img src="img/producto4.jpg" alt="Galletas decoradas" />
+      <h3>Galletas Decoradas</h3>
+      <p>Personalizadas para cualquier ocasión.</p>
+    </div>
+  </div>
+</section>
+
+    <section id="servicios" class="servicios">
+      <h2>Nuestros Servicios</h2>
+      <div class="grid-servicios">
+        <div class="card">
+          <img src="img/servicio1.jpg" alt="Tortas Personalizadas" />
+          <h3><i class="fas fa-birthday-cake"></i> Tortas Personalizadas</h3>
+          <p>Diseñadas a tu gusto y para todo tipo de celebraciones.</p>
+        </div>
+        <div class="card">
+          <img src="img/servicio2.jpg" alt="Cupcakes Temáticos" />
+          <h3><i class="fas fa-cookie"></i> Cupcakes Temáticos</h3>
+          <p>Sabores únicos con diseños creativos para eventos especiales.</p>
+        </div>
+        <div class="card">
+          <img src="img/servicio3.jpg" alt="Postres Gourmet" />
+          <h3><i class="fas fa-ice-cream"></i> Postres Gourmet</h3>
+          <p>Delicias artesanales para compartir con quienes más quieres.</p>
+        </div>
+        <div class="card">
+         <img src="img/servicio4.jpg" alt="Mesas de Dulces" />
+         <h3><i class="fas fa-table"></i> Mesas de Dulces</h3>
+         <p>Montaje completo de mesas temáticas con dulces artesanales y decoración personalizada.</p>
+        </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h2>Contacto</h2>
+      <p><i class="fas fa-envelope"></i> dulcetentación@pasteleria.com</p>
+      <p><i class="fas fa-phone"></i> +51 987 654 321</p>
+       <div class="redes">
+        <a href="https://web.facebook.com/Maribel.Herrera20?_rdc=1&_rdr#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://telegram.org" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </section>
+  </main>
+
+    <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 Pastelería "Dulce Tentación". Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+          document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.main-nav').classList.toggle('active');
+    });
+  </script>
+   <script src="https://kit.fontawesome.com/0e0891a066.js" crossorigin="anonymous"></script>
+</body>
+</html>
